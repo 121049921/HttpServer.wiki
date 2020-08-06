@@ -1,0 +1,1 @@
+调试:启动HttpServer项目,点击启动服务,在浏览器中输入http://127.0.0.1:8081/Test/GetList?parma1=1&parma2=2   可以断点调试测试运行
